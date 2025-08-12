@@ -54,15 +54,13 @@ images/
 
 #### 2. 成交案例照片 (`images/cases/`)
 - **檔案名稱建議**：
-  - `case-1-toutian.jpg` (透天厝案例)
-  - `case-2-huaxia.jpg` (華廈案例)
-  - `case-3-land.jpg` (土地案例)
-- **建議尺寸**：至少 400x300 像素
+  - `case-1.jpg` (宜蘭市台大校園低總價華夏)
+  - `case-2.jpg` (宜蘭市民族路優質透天)
+  - `case-3.jpg` (羅東商業店面)
+- **建議尺寸**：1080x1080 像素（正方形）
 - **檔案格式**：JPG 或 PNG
 - **用途**：成交案例展示區塊
 - **替換方式**：將照片放入 `images/cases/` 資料夾，並在 `index.html` 中替換對應的圖片路徑
-
-
 
 ### 🔧 如何替換照片
 
@@ -78,17 +76,14 @@ images/
    ```html
    <!-- 在 index.html 中找到這段程式碼 -->
    <div class="case-image">
-       <img src="images/cases/case-1-toutian.jpg" alt="透天厝成交案例">
+       <img src="images/cases/case-1.jpg" alt="宜蘭市台大校園低總價華夏">
    </div>
    ```
-
-
 
 ## 自訂內容
 
 ### 需要更新的內容
 1. **社群連結**：在 `index.html` 中更新 Facebook、Instagram、Threads 的連結
-2. **成交案例詳情**：更新案例的成交金額和時間
 
 ### 顏色自訂
 如需調整顏色，請修改 `styles.css` 檔案中的 CSS 變數：
