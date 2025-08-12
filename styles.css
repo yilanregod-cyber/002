@@ -6,11 +6,11 @@
 }
 
 :root {
-    --primary-color: #1e3a8a; /* 深鐵藍 */
-    --secondary-color: #3b82f6; /* 較亮的藍色 */
-    --accent-color: #1d4ed8; /* 強調色 */
+    --primary-color: #8B2635; /* 酒紅色 */
+    --secondary-color: #A23B72; /* 較亮的酒紅色 */
+    --accent-color: #C44569; /* 強調色 */
     --white: #ffffff;
-    --light-gray: #f8fafc;
+    --light-gray: #fdf2f8;
     --gray: #64748b;
     --dark-gray: #334155;
     --text-color: #1e293b;
@@ -126,6 +126,23 @@ body {
     align-items: center;
 }
 
+/* 首頁上方補強重點列 */
+.hero-text .highlights {
+    margin-top: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.highlight-tag {
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.35);
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 999px;
+    font-size: 0.9rem;
+}
+
 .hero-text h1 {
     font-size: 3.5rem;
     font-weight: 700;
@@ -226,8 +243,28 @@ body {
 }
 
 .about-content {
-    max-width: 800px;
+    max-width: 1000px;
     margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+.about-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-photo {
+    width: 250px;
+    height: 320px;
+    object-fit: cover;
+    object-position: top center;
+    border-radius: 15px;
+    box-shadow: var(--shadow-lg);
+    border: 3px solid var(--white);
 }
 
 .about-text h3 {
@@ -412,14 +449,36 @@ body {
 
 .contact-content {
     display: grid;
-    grid-template-columns: 2fr 1fr;
-    gap: 3rem;
+    grid-template-columns: 1fr; /* 重新設計為單欄：名片 -> 項目 -> 社群 */
+    gap: 2rem;
+    align-items: start;
+}
+
+.contact-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact-photo {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: var(--shadow-lg);
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    margin-bottom: 2rem;
+}
+
+.contact-photo:hover {
+    transform: scale(1.05);
 }
 
 .contact-info {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 2rem;
+    grid-template-columns: 1fr; /* 單欄列表顯示 */
+    gap: 1rem;
 }
 
 .contact-item {
@@ -458,17 +517,29 @@ body {
     color: var(--gray);
 }
 
+.contact-details a {
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-details a:hover {
+    color: var(--accent-color);
+    text-decoration: underline;
+}
+
 .social-links h3 {
     color: var(--primary-color);
-    font-size: 1.5rem;
+    font-size: 1.2rem;
     font-weight: 600;
-    margin-bottom: 1.5rem;
+    margin-bottom: 1rem;
+    margin-top: 1rem;
 }
 
 .social-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 0.8rem;
 }
 
 .social-link {
@@ -476,12 +547,13 @@ body {
     align-items: center;
     gap: 0.5rem;
     background-color: var(--white);
-    padding: 1rem;
+    padding: 0.8rem;
     border-radius: 10px;
     text-decoration: none;
     color: var(--text-color);
     transition: all 0.3s ease;
     box-shadow: var(--shadow);
+    font-size: 0.9rem;
 }
 
 .social-link:hover {
@@ -569,6 +641,17 @@ body {
         grid-template-columns: 1fr;
         text-align: center;
         gap: 2rem;
+    }
+    
+    .about-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 2rem;
+    }
+    
+    .about-photo {
+        width: 200px;
+        height: 260px;
     }
     
     .hero-text h1 {

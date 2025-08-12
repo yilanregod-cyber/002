@@ -245,7 +245,7 @@ document.addEventListener('DOMContentLoaded', function() {
     // 電話號碼點擊撥打
     const phoneLinks = document.querySelectorAll('.contact-details p');
     phoneLinks.forEach(link => {
-        if (link.textContent.includes('0906-991-023')) {
+        if (link.textContent.includes('0987335188')) {
             link.style.cursor = 'pointer';
             link.addEventListener('click', function() {
                 window.open(`tel:${this.textContent.trim()}`);
@@ -254,13 +254,12 @@ document.addEventListener('DOMContentLoaded', function() {
     });
 
     // LINE 連結點擊
-    const lineLinks = document.querySelectorAll('.contact-details p');
+    const lineLinks = document.querySelectorAll('.contact-details a');
     lineLinks.forEach(link => {
-        if (link.textContent.includes('@138vjxlm')) {
+        if (link.href.includes('line.me')) {
             link.style.cursor = 'pointer';
-            link.addEventListener('click', function() {
-                window.open('https://line.me/ti/p/@138vjxlm');
-            });
+            link.style.color = 'var(--primary-color)';
+            link.style.textDecoration = 'underline';
         }
     });
 });
